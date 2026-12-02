@@ -7,7 +7,13 @@ authors = [
     { name = "Pierre Techer", email = "techerpierre.pro@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.1",
+    "scipy>=1.18.1",
+    "seaborn>=0.13.2",
+]
 
 [project.scripts]
 tech-nova = "tech_nova:main"
